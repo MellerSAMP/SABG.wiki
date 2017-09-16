@@ -1,0 +1,17 @@
+## **San Andreas Battleground's Gamemode**
+**Gameplay Documentation: Food, hunger, thirst and surviving.**
+
+***
+
+**Staying alive**
+can be a bit since there are quite a few ways to both die but also survive in the game mode. One common way to die is by hunger or thirst. This can easily be avoided by keeping your hunger and thirst up to date. Food can be found mostly in houses, but mushrooms can also be grown in the forest.
+
+
+
+
+**Apple**
+----
+The Apple can generate from 15 to 25 percent of energy to your body and covers
+your exhaustion for over 15 minutes, the Apple can be found at trees, houses,
+chests and some special Zombies.
+----
