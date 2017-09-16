@@ -10,8 +10,4 @@ can be a bit since there are quite a few ways to both die but also survive in th
 
 
 **Apple**
-----
-The Apple can generate from 15 to 25 percent of energy to your body and covers
-your exhaustion for over 15 minutes, the Apple can be found at trees, houses,
-chests and some special Zombies.
-----
+The apple generates from 15 to 25 percent of Energy and keeps your exhaustion in top form for about 15 minutes. The apple has two kinds, one green, and one red. The red one gives 10 to 15 percent more thirst energy while the green gives none. The apples can be found near some type of tree's, in some type of zombie's and some type of chests and air drops.
