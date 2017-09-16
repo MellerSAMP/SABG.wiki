@@ -1,6 +1,12 @@
 ## **San Andreas Battleground's Gamemode**
 
 ***
+**Gameplay Documentation**
+
+http://test.com[Food, hunger, thirst, surviving.]
+
+
+***
 **Server Documentation**
 ```
 gamemode.p
