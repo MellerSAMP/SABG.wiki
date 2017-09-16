@@ -1,0 +1,23 @@
+## **San Andreas Battleground's Gamemode**
+
+***
+**Server Documentation**
+```
+gamemode.p
+   - This is one of the smaller files for the gamemode, it'll basically tell the server what to enable and disable by defaults.
+
+database.p
+   - The main MySQL connections happen here, queries are made outside in stand-alone files, such as player_default.p and so on.
+
+default_player.p
+   - This handles /ONLY/ the player account's login and registration, restricting it to multiple files.
+
+player_logs.p
+   - N/A
+
+item.p
+   - All the main items such as guns, food, backpacks, objects, GPSs, etc etc are created in this file.
+
+player_items.p
+   - It's only called when a player spawns, and then loads the player's items. This includes opening the inventory and selecting items from there and so on.
+```
