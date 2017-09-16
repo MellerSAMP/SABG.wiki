@@ -3,7 +3,7 @@
 ***
 **Gameplay Documentation**
 
-http://test.com[Food, hunger, thirst, surviving.]
+https://github.com/MellerSAMP/SABG/wiki/Food,-hunger,-thirst-and-surviving.[Food, hunger, thirst, surviving.]
 
 
 ***
