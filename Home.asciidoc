@@ -1,8 +1,9 @@
 ## **San Andreas Battleground's Gamemode**
 **Gameplay Documentation**
 
-https://github.com/MellerSAMP/SABG/wiki/Food,-hunger,-thirst-and-surviving.[Food, hunger, thirst, surviving.]
-https://github.com/MellerSAMP/SABG/wiki/Zombies[Zombies.]
+https://github.com/MellerSAMP/SABG/wiki/Food,-hunger,-thirst-and-surviving[Food, hunger and survival]
+
+https://github.com/MellerSAMP/SABG/wiki/Zombies[Zombies]
 
 ***
 **Server Documentation**
